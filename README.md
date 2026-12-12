@@ -20,6 +20,7 @@ Estructura del proyecto
 │   ├── main.py
 │   └── mascota.py
 └── README.md
+
 Reflexión: Diferencias entre Programación Tradicional y POO
 Organización del código: En la programación tradicional el programa gira en torno a funciones y variables sueltas que reciben datos como parámetros; en POO el código se organiza en clases y módulos reutilizables (mascota.py y main.py).
 Manejo de la información: En el enfoque tradicional, si se quieren manejar varias mascotas hay que guardar los datos en tuplas o listas por separado; en POO cada mascota es un objeto independiente que agrupa sus propios atributos y comportamientos (mascota1, mascota2).
